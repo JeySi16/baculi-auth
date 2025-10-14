@@ -6,12 +6,12 @@ import { getAuth } from "firebase/auth";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_AUTH_DOMAIN",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_STORAE_BUCKET",
-  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-  appId: "YOUR_APP_ID",
+  apiKey: "AIzaSyC-CmV_Zx0MHb0Bw2ibbtuGrzldNCYqoRY",
+  authDomain: "nextjs-auth-project-4d0cd.firebaseapp.com",
+  projectId: "nextjs-auth-project-4d0cd",
+  storageBucket: "nextjs-auth-project-4d0cd.firebasestorage.app",
+  messagingSenderId: "503159100245",
+  appId: "1:503159100245:web:0fa391d8fc613b538555dc"
 };
 
 // Initialize Firebase
